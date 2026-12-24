@@ -1,7 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-// Temporary placeholder. Replace with: runApp(ProviderScope(child: App()))
-// once bootstrap.dart and app.dart are implemented.
+import 'package:dorak/app.dart';
+
 void main() {
-  runApp(const MaterialApp(home: Scaffold(body: Center(child: Text('Dorak')))));
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const ProviderScope(child: App()));
 }
